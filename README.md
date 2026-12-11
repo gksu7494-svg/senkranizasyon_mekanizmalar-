@@ -1,0 +1,1 @@
+# senkranizasyon_mekanizmalar-
